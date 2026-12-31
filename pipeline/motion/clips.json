@@ -1,0 +1,84 @@
+{
+ "speed": {
+  "sit": "s01_sit",
+  "take": "s02_take",
+  "stamp": "s04_stamp",
+  "stamp2": "s04_stamp2",
+  "sui": "sui_speed",
+  "look": "s09_look",
+  "shake": "s10_shakeA",
+  "wind": "s11_a",
+  "slap": "s15_slap",
+  "walk": "walk_speed",
+  "shock": "s18_speed",
+  "dive": "s19_dive",
+  "crouch": "s20_crouch",
+  "hold": "s25_hold",
+  "stop": "s27_walk",
+  "idle": "idle_1"
+ },
+ "trump": {
+  "give": "s02_give",
+  "wag": "s03_wag",
+  "wag2": "s03_wag2",
+  "walk": "walk_trump",
+  "take": "s25_take",
+  "drink": "s26_drink",
+  "sui": "sui_trump",
+  "idle": "idle_2"
+ },
+ "beast": {
+  "proud": "s07_proud",
+  "throw": "s08_throw",
+  "throw2": "s08_throw2",
+  "shrug": "s09_shrug",
+  "walk": "walk_beast",
+  "shock": "s18_beast",
+  "drop": "s21_beast",
+  "sui": "sui_beast",
+  "idle": "idle_1"
+ },
+ "elon": {
+  "shake": "s10_shakeB",
+  "look": "s11_b",
+  "pat": "s12_pat",
+  "walk": "walk_elon",
+  "shock": "s18_elon",
+  "drop": "s21_elon",
+  "sui": "sui_elon",
+  "idle": "idle_2"
+ },
+ "ronaldo": {
+  "phone": "s13_phone",
+  "sui": "sui_ron",
+  "stand": "s15_stand",
+  "walk": "walk_ron",
+  "shock": "s18_ron",
+  "drop": "s21_ron",
+  "idle": "idle_1"
+ },
+ "messi": {
+  "walk": "walk_mes",
+  "wave": "s17_wave",
+  "wave2": "s17_wave2",
+  "drop": "s21_mes",
+  "sui": "sui_mes",
+  "idle": "idle_2"
+ },
+ "robot": {
+  "walk": "walk_robot",
+  "idle": "idle_2"
+ },
+ "man": {
+  "waveA": "s05_a",
+  "waveB": "s05_b",
+  "sui1": "sui_c1",
+  "sui2": "sui_c2",
+  "sui3": "sui_beast",
+  "grab1": "s08_grab1",
+  "grab2": "s08_grab2",
+  "grab3": "s08_grab3",
+  "idle": "idle_1",
+  "idle2": "idle_2"
+ }
+}

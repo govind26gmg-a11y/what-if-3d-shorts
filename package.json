@@ -1,0 +1,30 @@
+{
+  "name": "what-if-3d-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Vertical 'What If' comedy shorts in real 3D, built from code with three.js and Remotion",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "stills": "node scripts/list.mjs",
+    "render": "node scripts/render.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "@remotion/bundler": "^4.0.539",
+    "@remotion/cli": "^4.0.539",
+    "@remotion/renderer": "^4.0.539",
+    "@remotion/three": "^4.0.539",
+    "@types/react": "^19.3.0",
+    "@types/three": "^0.170.0",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.539",
+    "three": "^0.170.0",
+    "typescript": "^5.9.3"
+  }
+}
