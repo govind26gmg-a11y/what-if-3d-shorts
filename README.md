@@ -18,7 +18,7 @@ A 49-second vertical comedy short, made as a real 3D scene **entirely in code** 
 ## The story
 
 ### 1. The hook
-> What if IShowSpeed became president for one day? Trump hands him the keys.
+> What if IShowSpeed became president for one day? Trump hands him the keys.<br>
 > **Trump:** "Just don't touch the red button."
 
 ![Speed in the president's chair, the keys, and Trump's warning](docs/images/1-hook.jpg)
@@ -33,14 +33,14 @@ The warning is the promise of the whole video: you now want to see that button p
 This sets up the running gag. One person will obey the law and another will break it.
 
 ### 3. MrBeast gets the money
-> He puts MrBeast in charge of the money.
-> **MrBeast:** "Everybody gets a million dollars!"
+> He puts MrBeast in charge of the money.<br>
+> **MrBeast:** "Everybody gets a million dollars!"<br>
 > By lunch, America is broke.
 
 ![The vault, the flying cash, the crowd](docs/images/3-mrbeast.jpg)
 
 ### 4. Elon rents the lawn
-> So Speed rents the front lawn to Elon Musk, and Elon parks a rocket on it.
+> So Speed rents the front lawn to Elon Musk, and Elon parks a rocket on it.<br>
 > **Elon:** "I'll just leave this here."
 
 ![The handshake, the rocket landing, Elon beside it](docs/images/4-elon.jpg)
@@ -48,15 +48,15 @@ This sets up the running gag. One person will obey the law and another will brea
 America is broke, so Speed needs rent. Each scene causes the next one.
 
 ### 5. Ronaldo flies in
-> Ronaldo sees it on the news and flies in.
-> **Ronaldo:** "SUI!"
+> Ronaldo sees it on the news and flies in.<br>
+> **Ronaldo:** "SUI!"<br>
 > So Speed makes him vice president.
 
 ![Ronaldo falls from the sky, lands the SUI and gets the job](docs/images/5-ronaldo.jpg)
 
 ### 6. Messi breaks the law
-> Then Messi walks in.
-> **Messi:** "Hello."
+> Then Messi walks in.<br>
+> **Messi:** "Hello."<br>
 > He broke the law! Speed panics, dives behind the desk...
 
 ![Messi walks in and says hello, Speed dives](docs/images/6-messi.jpg)
